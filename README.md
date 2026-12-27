@@ -1,234 +1,133 @@
+&#x20;\<div align="center">   \<img src="./assets/brand/banner-640x3202-2.png" alt="Banner TKR7" width="100%" /> \</div>
 
-<div align="center">
-  <img src="./assets/brand/banner-640x3202-2.png" alt="Banner TKR7" />
-</div>
+\<h1 align="center">Thomas Kirmeier\</h1>
 
----
+\<p align="center">   \<strong>Desenvolvedor Backend | Python • FastAPI • Flask\</strong> \</p>
 
-<h1 align="center">Thomas Kirmeier</h1>
-
-<p align="center">
-  Desenvolvedor Backend em formação | Python • Flask • FastAPI
-</p>
-
-<p align="center">
-  <a href="https://github.com/Tkr7-Alice">GitHub</a> •
-  <a href="https://www.linkedin.com/in/thomas-kirmeier/">LinkedIn</a>
-</p>
+\<p align="center">   \<a href="[https://github.com/Tkr7-Alice](https://github.com/Tkr7-Alice)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/thomas-kirmeier/](https://www.linkedin.com/in/thomas-kirmeier/)">LinkedIn\</a> \</p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-Sou desenvolvedor em formação, com foco em **Backend, APIs e Arquitetura de Sistemas**.
+Desenvolvedor em formação, com formação técnica em Informática para Internet e foco em desenvolvimento Backend.
 
-Tenho formação técnica em Informática para Internet e experiência prática no desenvolvimento de projetos web e mobile.
+Trabalho com Python, Flask e FastAPI na construção de APIs REST, regras de negócio e integração com bancos de dados.
 
-Atualmente, concentro meus estudos em Python, utilizando **Flask e FastAPI** para desenvolver aplicações backend, trabalhar com regras de negócio, integração com bancos de dados e organização de projetos.
+Também desenvolvo aplicações utilizando React e TypeScript, buscando compreender e construir soluções completas, desde o backend até a interface.
 
-Também tenho experiência com React, TypeScript e Flutter, o que me permite compreender a integração entre diferentes partes de uma aplicação.
+Tenho interesse em arquitetura de software, sistemas SaaS, boas práticas de desenvolvimento e evolução contínua.
 
-Busco evoluir continuamente como desenvolvedor e contribuir com projetos reais, aplicando boas práticas de desenvolvimento e organização de código.
+## Tecnologias
 
----
+**Backend**
 
-## 🧠 Foco atual
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask](https://skillicons.dev/icons?i=python,fastapi,flask)" alt="Python, FastAPI e Flask" /> \</p>
 
-- Desenvolvimento Backend com Python
-- APIs REST utilizando Flask e FastAPI
-- Arquitetura em camadas (Services e Repositories)
-- Modelagem e integração com bancos de dados
-- Autenticação e autorização com JWT
-- Validação de dados e regras de negócio
-- Desenvolvimento de sistemas SaaS
-- Integração entre frontend e backend
+Python • FastAPI • Flask • SQLAlchemy • Alembic • APIs REST • JWT
 
----
+**Frontend**
 
-## 🛠️ Stack
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,ts,js,html,css,vite](https://skillicons.dev/icons?i=react,ts,js,html,css,vite)" alt="React, TypeScript, JavaScript, HTML, CSS e Vite" /> \</p>
 
-### Backend
+React • TypeScript • JavaScript • HTML5 • CSS3 • Vite
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask" alt="Python, FastAPI e Flask" />
-</p>
+**Banco de dados**
 
-- Python
-- Flask
-- FastAPI
-- SQLAlchemy
-- Alembic
-- JWT
-- APIs REST
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgresql](https://skillicons.dev/icons?i=postgresql)" alt="PostgreSQL" /> \</p>
 
-### Frontend
+PostgreSQL • Modelagem de dados • SQL
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite" alt="React, TypeScript, JavaScript, HTML, CSS e Vite" />
-</p>
+**Mobile**
 
-- React
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
-- Vite
+\<p>   \<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" alt="Flutter e Dart" /> \</p>
 
-### Banco de dados
+Flutter • Dart
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgresql" alt="PostgreSQL" />
-</p>
+**Ferramentas**
 
-- PostgreSQL
-- Modelagem de dados
-- Integração com backend
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,figma](https://skillicons.dev/icons?i=git,github,postman,vscode,figma)" alt="Git, GitHub, Postman, VS Code e Figma" /> \</p>
 
-### Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter e Dart" />
-</p>
-
-- Flutter
-- Dart
-
-### Ferramentas e infraestrutura
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma" alt="Git, GitHub, Postman, VS Code e Figma" />
-</p>
-
-- Git e GitHub
-- Postman
-- Render
-- Supabase
-- VS Code
-- Figma
+Git • GitHub • Postman • VS Code • Figma • Render • Supabase
 
 ---
 
-## 📌 Projetos em destaque
+## Projetos em destaque
 
-### 🔹 WebPonto SaaS
+### WebPonto SaaS
 
-**Sistema SaaS de controle de ponto — em desenvolvimento**
+**Plataforma SaaS de gestão de jornada e controle de ponto.**
 
-Projeto voltado à construção de uma plataforma de controle de ponto, com foco na organização do backend e estruturação de uma aplicação SaaS.
+Sistema multiempresa desenvolvido para gerenciamento de colaboradores, registros de ponto, relatórios e administração de empresas.
 
-**Conceitos trabalhados:**
-- Arquitetura em camadas
-- Separação entre serviços e repositórios
-- Autenticação e autorização
-- Regras de negócio
-- Modelagem de dados
-- Estruturação de aplicação SaaS
+- Arquitetura Backend com Services e Repositories.
+- Autenticação e autorização.
+- Gestão de usuários e empresas.
+- Regras de negócio e controle de planos.
+- Integração entre frontend e backend.
 
-**Stack:** Python • FastAPI • SQLAlchemy • PostgreSQL • React • TypeScript
+**Stack:** Python • FastAPI • SQLAlchemy • Alembic • PostgreSQL • React • TypeScript
 
-🔗 [Acessar repositório](https://github.com/Tkr7-Alice/webponto_saas)
+[Ver repositório](https://github.com/Tkr7-Alice/webponto_saas)
 
----
+### Sistema Cadastro
 
-### 🔹 Sistema Cadastro
+**Aplicação web para cadastro e gerenciamento de pessoas.**
 
-**Aplicação web de cadastro e gerenciamento de pessoas**
+Sistema com área pública de cadastro e painel administrativo para gerenciamento e análise dos registros.
 
-Sistema web com área pública para cadastro e consulta de pessoas e painel administrativo para gerenciamento dos registros.
-
-**Funcionalidades:**
-- Cadastro e consulta de pessoas
-- Autenticação administrativa
-- Gerenciamento de registros
-- Aprovação e rejeição de cadastros
-- Integração entre frontend e backend
-- Banco de dados PostgreSQL
-- Deploy da aplicação web
+- Cadastro e consulta de pessoas.
+- Autenticação administrativa.
+- Aprovação e rejeição de registros.
+- Filtros e gerenciamento de dados.
+- Integração com PostgreSQL.
 
 **Stack:** Python • Flask • PostgreSQL • React • TypeScript
 
-🔗 [Acessar repositório](https://github.com/Tkr7-Alice/sistema-cadastro)
+[Ver repositório](https://github.com/Tkr7-Alice/sistema-cadastro)
+
+### Recicla+
+
+**Aplicação mobile desenvolvida com Flutter.**
+
+Projeto voltado ao desenvolvimento mobile utilizando Dart e Flutter.
+
+**Stack:** Flutter • Dart
+
+[Ver repositório](https://github.com/Tkr7-Alice/recicla_mais)
+
+### InfoNOW
+
+**Painel web com consumo de APIs públicas.**
+
+Projeto de desenvolvimento frontend, integração com serviços externos e organização de interfaces.
 
 ---
 
-### 🔹 Recicla+
+## Atualmente estudando
 
-**Aplicação mobile desenvolvida com Flutter**
-
-Projeto mobile desenvolvido com Flutter e Dart, com integração a backend.
-
-**Tecnologias:** Flutter • Dart
-
-🔗 [Acessar repositório](https://github.com/Tkr7-Alice/recicla_mais)
+- Arquitetura de software e organização de projetos.
+- Desenvolvimento de APIs com Python.
+- Segurança e autenticação.
+- Banco de dados e otimização de consultas.
+- Desenvolvimento e estruturação de aplicações SaaS.
 
 ---
 
-### 🔹 InfoNOW
+## GitHub Stats
 
-**Painel web com consumo de APIs públicas**
+\<div align="center">   \<img height="165" src="[https://github-readme-stats-ten-gilt.vercel.app/api?username=Tkr7-Alice&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats-ten-gilt.vercel.app/api?username=Tkr7-Alice\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Estatísticas do GitHub" />   \<img height="165" src="[https://github-readme-stats-ten-gilt.vercel.app/api/top-langs/?username=Tkr7-Alice&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats-ten-gilt.vercel.app/api/top-langs/?username=Tkr7-Alice\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Linguagens mais utilizadas" /> \</div>
 
-Projeto desenvolvido com foco em consumo de APIs, organização de interfaces e experiência com desenvolvimento frontend.
+## Atividade
 
----
-
-## 📚 Em aprendizado contínuo
-
-Atualmente, estou aprofundando meus conhecimentos em:
-
-- Python e desenvolvimento backend
-- Flask e FastAPI
-- Arquitetura de software
-- Boas práticas de desenvolvimento
-- Segurança e autenticação de APIs
-- Bancos de dados e modelagem
-- Estruturação de sistemas SaaS
+\<div align="center">   \<img src="[https://raw.githubusercontent.com/Tkr7-Alice/Tkr7-Alice/output/snake.svg](https://raw.githubusercontent.com/Tkr7-Alice/Tkr7-Alice/output/snake.svg)" alt="Animação de contribuições do GitHub" /> \</div>
 
 ---
 
-## 📊 GitHub Stats
+## Contato
 
-<p align="center">
-  <img src="https://github-readme-stats-ten-gilt.vercel.app/api?username=Tkr7-Alice&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/thomas-kirmeier/](https://www.linkedin.com/in/thomas-kirmeier/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/Tkr7-Alice](https://github.com/Tkr7-Alice)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.instagram.com/tkr7.digital/](https://www.instagram.com/tkr7.digital/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a>   \<a href="[https://wa.me/5582996089123](https://wa.me/5582996089123)">     \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp" />   \</a> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats-ten-gilt.vercel.app/api/top-langs/?username=Tkr7-Alice&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">   \<strong>Aberto a oportunidades profissionais, colaboração e novos desafios.\</strong> \</p>
 
----
-
-## 🐍 Atividade
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tkr7-Alice/Tkr7-Alice/output/snake.svg" alt="Snake de contribuições do GitHub" />
-</p>
-
----
-
-## 📬 Contato
-
-<p align="center">
-  <a href="https://github.com/Tkr7-Alice">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/thomas-kirmeier/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-
-  <a href="https://www.instagram.com/tkr7.digital/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-
-  <a href="https://wa.me/5582996089123">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  Aberto a oportunidades de aprendizado, colaboração e desenvolvimento
-  <br />
-  <strong>Backend • Python • Desenvolvimento Web</strong>
-</p>
+\<p align="center">   Backend • Python • APIs • Desenvolvimento Web \</p>
